@@ -1,0 +1,4 @@
+id,type,brand,model,year,mileage,top_speed,engine_cc,team,formula_class,downforce_kg,championships
+1,Car,toyota supra,mk4,2001,140000.0,,,,,,
+2,Car,nissan gtr,r35,2006,190000.0,,,,,,
+3,RaceCar,ferrari,f40,2025,0.0,400.0,1600,Independent,,,
